@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Log 查看</title>
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Log 查看</h1>
+      <p class="hint">从本地 <code>logs</code> 目录加载模拟远端日志，选择文件查看内容。</p>
+
+      <section class="toolbar" aria-label="日志选择">
+        <label for="log-select">日志文件</label>
+        <select id="log-select" disabled>
+          <option value="">加载中…</option>
+        </select>
+        <span id="log-meta" class="meta" hidden></span>
+      </section>
+
+      <p id="status" class="status" role="status"></p>
+
+      <pre id="log-view" class="log-view" aria-label="日志内容" hidden></pre>
+    </main>
+    <script src="/js/app.js" defer></script>
+  </body>
+</html>
